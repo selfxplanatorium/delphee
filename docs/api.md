@@ -2,7 +2,7 @@
 
 Delphee serves JSON, PDF files, and a small browser interface. The default local base URL is `http://localhost:7822`.
 
-The TypeScript interfaces in [`src/types.ts`](../src/types.ts) define the JSON response fields.
+The JSON response fields are assembled by the handlers in [`api.go`](../api.go), [`documents.go`](../documents.go), and [`derived.go`](../derived.go), with page parsers in [`internal/parse`](../internal/parse).
 
 ## Authentication
 
@@ -54,7 +54,7 @@ Both fields are required. A successful response has this form:
 }
 ```
 
-The process accepts at most five login requests in a rolling 60-second window. This limit is shared by all clients of one Delphee process. A rejected request returns `429` and a `Retry-After` header.
+Each process accepts up to five login attempts per student ID in a rolling 60-second window. A rejected request returns `429` and a `Retry-After` header.
 
 ### Read session status
 
@@ -81,7 +81,8 @@ These routes require a valid bearer token or session cookie.
 | `GET` | `/piano/pdf` | Study plan PDF from GOMP |
 | `GET` | `/tasse` | `SituazioneTasse` |
 | `GET` | `/servizi` | `ServiziResponse` |
-| `GET` | `/servizi/genera` | `{ "code": string | null }` |
+| `GET` | `/servizi/dettaglio` | Service activation `codes` and optional `azione` |
+| `POST` | `/servizi/genera` | `{ "code": string | null }` |
 | `GET` | `/certificati` | `CertificatiResponse` |
 | `GET` | `/verbali` | `VerbaliResponse` |
 | `GET` | `/esami-pendenti` | `EsamiPendentiResponse` |
@@ -131,16 +132,20 @@ With `insegnamento=COURSE_CODE`, it uses the older single-course lookup and retu
 
 The calendar path returns an empty array when Delphi does not provide results or the best-effort lookup fails.
 
+### Read service activation details
+
+`GET /servizi/dettaglio` requires `path`, an activation page path returned by `/servizi`. It returns the activation codes found on that page and, when present, the on-demand generation `azione`. The path must be a `/totem/*.jsp` path.
+
 ### Generate a service code
 
-`GET /servizi/genera` performs the upstream action that creates a code for services such as MyCampusXApp.
+`POST /servizi/genera` performs the upstream action that creates a code for services such as MyCampusXApp.
 
-It requires both parameters:
+It requires both query parameters:
 
 - `ctx`: the service activation page returned by `/servizi`
 - `path`: the generation action returned in the service's `azione.path`
 
-Both values must be `/totem/*.jsp` paths. The request changes state in Delphi even though the current HTTP method is `GET`. Call it only after an explicit user action.
+Both values must be `/totem/*.jsp` paths. The request changes state in Delphi. Call it only after an explicit user action.
 
 ### Read exam bookings
 
@@ -233,7 +238,7 @@ The server accepts only relative `.jsp` paths made of letters, digits, underscor
 
 ## Portal proxy
 
-`/totem/*` passes a single authenticated request to the matching Delphi path. It supports the HTTP methods handled by Express and forwards raw form bodies up to 8 MB.
+`/totem/*` passes a single authenticated request to the matching Delphi path. It accepts the HTTP methods used by the portal and forwards raw form bodies up to 8 MB.
 
 The proxy does not cache responses, apply the normal upstream delay, retry failed requests, or rewrite response bodies. It rewrites same-origin redirect locations so navigation remains on the Delphee origin.
 

@@ -9,4 +9,4 @@ Use this page as the index for the maintained project documentation.
 - [Operations and deployment](docs/operations.md): configuration, verification, logging, and deployment notes
 - [UI design notes](DESIGN.md): current browser interface structure and styling
 
-The TypeScript interfaces in [`src/types.ts`](src/types.ts) are the source of truth for JSON response fields. The route definitions in [`src/server/routes.ts`](src/server/routes.ts) are the source of truth for the HTTP interface.
+The Go handlers in [`api.go`](api.go), [`live.go`](live.go), [`documents.go`](documents.go), [`derived.go`](derived.go), and [`plan.go`](plan.go), together with the parsers in [`internal/parse`](internal/parse) and [`internal/insights`](internal/insights), define the JSON response fields. The HTTP routes are registered in [`main.go`](main.go) and [`web.go`](web.go).

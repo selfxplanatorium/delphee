@@ -1,12 +1,13 @@
+.git/
+.gitignore
 node_modules/
-dist/
+delphee
 data/
 captures/
 shots/
 tests/
 scripts/
-.git/
-.gitignore
+docs/
 .env
 .env.local
 .env.*.local

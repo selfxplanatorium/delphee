@@ -10,7 +10,7 @@ Delphee è un servizio HTTP non ufficiale per il portale studenti Delphi dell'Un
 
 Il progetto include anche una piccola interfaccia web e un account demo offline. È un progetto personale e non è affiliato con l'università.
 
-[![Node.js](https://img.shields.io/badge/Node.js-%E2%89%A522-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org)
+[![Go](https://img.shields.io/badge/Go-%E2%89%A51.26-00ADD8?logo=go&logoColor=white)](https://go.dev)
 [![Licenza](https://img.shields.io/badge/licenza-MIT-green)](LICENSE)
 
 ## Cosa offre
@@ -34,27 +34,23 @@ Delphee dipende dalle pagine HTML di Delphi. Una modifica al portale può interr
 
 ## Requisiti
 
-- Node.js 22 o successivo
-- npm
+- Go 1.26 o successivo
+- `pdftohtml` di poppler-utils per leggere i PDF dei piani di studi
 - Credenziali studente di Tor Vergata per i dati reali
 
 Le credenziali reali non servono per usare l'account demo.
 
 ## Avvio in locale
 
-Clona il repository e installa le dipendenze:
+Clona il repository e avvia il server:
 
 ```sh
 git clone https://github.com/selfxplanatorium/delphee.git
 cd delphee
-npm install
+go run .
 ```
 
-Avvia il server di sviluppo:
-
-```sh
-npm run dev
-```
+Go scarica le dipendenze del modulo al primo avvio. L'interfaccia web e gli asset statici sono incorporati nel binario da `web/*.html` e `src/server/static`, quindi non serve una build separata del frontend.
 
 Apri `http://localhost:7822` e accedi con l'account demo:
 
@@ -104,28 +100,30 @@ Delphee legge queste variabili d'ambiente opzionali all'avvio:
 | --- | --- | --- |
 | `DELPHI_BASE_URL` | `https://delphi.uniroma2.it` | URL base di Delphi |
 | `PORT` | `7822` | Porta del server HTTP |
-| `LOG_LEVEL` | `info` | Livello dei log Pino |
-| `NODE_ENV` | `development` | Modalità di esecuzione e formato dei log |
+| `LOG_LEVEL` | `info` | Livello dei log |
+| `NODE_ENV` | `development` | Modalità di esecuzione e formato dei log; mantenuta per compatibilità con il precedente runtime Node |
 
 Il server carica anche un file `.env` locale, se presente. Le credenziali degli studenti non sono valori di configurazione. I client le inviano a `POST /session/login`.
 
 ## Sviluppo e test
 
-Usa gli script del progetto per il normale sviluppo:
+Usa il toolchain Go per il normale sviluppo:
 
 ```sh
-npm run dev
-npm run typecheck
-npm test
-npm run build
-npm start
+go run .
+go vet ./...
+go test -race ./...
+go build -o delphee .
+./delphee
 ```
 
-I test usano fixture HTML di Delphi anonimizzate. Non richiedono un account studente reale.
+I test usano fixture HTML di Delphi anonimizzate in `tests/fixtures`. Non richiedono un account studente reale.
+
+Node.js non serve per eseguire, compilare o testare il servizio. Gli script Playwright facoltativi per gli screenshot in `scripts/*.mjs` usano Node.js e la dipendenza di sviluppo facoltativa `playwright-core`.
 
 ## Stato di Docker
 
-Il repository contiene un `Dockerfile` e una configurazione Compose per un servizio collegato a `127.0.0.1:7821`. La build Docker installa le dipendenze da `package.json` e rigenera `package-lock.json` all'interno dell'immagine; i lockfile non vengono intenzionalmente inclusi nel repository.
+Il repository contiene un `Dockerfile` multi-stage e una configurazione Compose per un servizio collegato a `127.0.0.1:7821`. Lo stage di build usa Go 1.26 e compila un binario statico con gli asset web incorporati. Lo stage di runtime gira come utente non privilegiato su Alpine, include i certificati CA e poppler-utils (`pdftohtml`), definisce un healthcheck e non contiene il runtime Node.js.
 
 Leggi [operazioni e deployment](docs/operations.md) prima di usare il servizio fuori dallo sviluppo locale.
 
@@ -139,11 +137,11 @@ Leggi [operazioni e deployment](docs/operations.md) prima di usare il servizio f
 
 ## Sicurezza e privacy
 
-Le sessioni, le credenziali e i dati in cache restano nella memoria del processo. Una sessione inattiva può essere rimossa dopo 30 minuti e il controllo viene eseguito ogni 5 minuti. Anche il logout e l'arresto del processo eliminano lo stato della sessione.
+Le sessioni, le credenziali e i dati in cache restano nella memoria del processo. La cache è associata a ogni sessione. Una sessione inattiva può essere rimossa dopo 30 minuti e il controllo viene eseguito ogni 5 minuti. Anche il logout e l'arresto del processo eliminano lo stato della sessione.
 
 Un bearer token permette di accedere alla sessione Delphee dello studente. Non salvarlo nei log e non inviarlo su una connessione non cifrata. Il server non offre TLS, storage condiviso o una protezione completa per l'esposizione pubblica.
 
-L'applicazione oscura nei log strutturati i campi noti che contengono credenziali. I messaggi di errore del sistema esterno possono comunque contenere dati imprevisti. Considera quindi i log potenzialmente sensibili e configura con attenzione conservazione e accesso.
+L'applicazione evita di registrare credenziali, cookie, token e header di autorizzazione. I messaggi di errore del sistema esterno possono comunque contenere dati imprevisti. Considera quindi i log potenzialmente sensibili e configura con attenzione conservazione e accesso.
 
 Leggi [architettura](docs/architecture.md) e [operazioni e deployment](docs/operations.md) per il comportamento completo e i limiti del servizio.
 

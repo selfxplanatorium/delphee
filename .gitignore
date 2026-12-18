@@ -1,15 +1,15 @@
 node_modules/
 package-lock.json
-dist/
+delphee
 .env
 captures/
 shots/
 PRODUCT.md
 TESTCREDENTIALS.md
 .tmp-shoot.mjs
-.claude/settings.local.json
+.tmp-shoot.mjs/
 *.log
 .claude/
-.tmp-shoot.mjs/
+.claude/settings.local.json
 Delphee Design System/
 .impeccable/
