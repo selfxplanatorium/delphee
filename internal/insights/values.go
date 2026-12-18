@@ -37,14 +37,6 @@ func mapField(m M, key string) M {
 	return asMap(raw(m, key))
 }
 
-func mapFieldPresent(m M, key string) M {
-	v := raw(m, key)
-	if v == nil {
-		return nil
-	}
-	return asMap(v)
-}
-
 func asSlice(v any) []M {
 	if v == nil {
 		return nil
@@ -128,16 +120,9 @@ func toFloat(v any) (float64, bool) {
 		return float64(x), true
 	case uint64:
 		return float64(x), true
-	case jsonNumber:
-		f, err := strconv.ParseFloat(string(x), 64)
-		return f, err == nil
 	}
 	return 0, false
 }
-
-// jsonNumber lets callers pass json.Number-like string values without importing
-// encoding/json in every file. It is only a compatibility hook for tests/tools.
-type jsonNumber string
 
 func getNum(m M, key string) (float64, bool) {
 	return toFloat(raw(m, key))

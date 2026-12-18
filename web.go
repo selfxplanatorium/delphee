@@ -26,7 +26,7 @@ var webRoutes = map[string]struct {
 	"/static/film-grain.png":   {"src/server/static/film-grain.png", "image/png", false},
 }
 
-func serveWeb(w http.ResponseWriter, r *http.Request, nonce, _ string) bool {
+func serveWeb(w http.ResponseWriter, r *http.Request, nonce string) bool {
 	if r.Method != http.MethodGet && r.Method != http.MethodHead {
 		return false
 	}
