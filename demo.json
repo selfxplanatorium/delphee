@@ -1,0 +1,797 @@
+{
+  "carriera": {
+    "header": {
+      "studente": "Mario Rossi",
+      "matricola": "0000000",
+      "cdl": "Ingegneria Informatica"
+    },
+    "esami": [
+      {
+        "numero": 1,
+        "codice": "8039245",
+        "nome": "Analisi Matematica I",
+        "ssd": "MAT/05",
+        "annoAccademico": "2021/2022",
+        "data": "2022-02-10",
+        "cfu": 9,
+        "voto": {
+          "tipo": "trentesimi",
+          "valore": 28,
+          "lode": false
+        },
+        "votoLabel": "28",
+        "note": null,
+        "tipoAttivita": null,
+        "verbale": "V-001",
+        "stato": "superato",
+        "isPartial": false
+      },
+      {
+        "numero": 2,
+        "codice": "8039246",
+        "nome": "Fondamenti di Informatica",
+        "ssd": "ING-INF/05",
+        "annoAccademico": "2021/2022",
+        "data": "2022-06-22",
+        "cfu": 12,
+        "voto": {
+          "tipo": "trentesimi",
+          "valore": 30,
+          "lode": true
+        },
+        "votoLabel": "30 e lode",
+        "note": null,
+        "tipoAttivita": null,
+        "verbale": "V-002",
+        "stato": "superato",
+        "isPartial": false
+      },
+      {
+        "numero": 3,
+        "codice": "8039247",
+        "nome": "Fisica Generale",
+        "ssd": "FIS/01",
+        "annoAccademico": "2021/2022",
+        "data": "2022-09-05",
+        "cfu": 9,
+        "voto": {
+          "tipo": "trentesimi",
+          "valore": 25,
+          "lode": false
+        },
+        "votoLabel": "25",
+        "note": null,
+        "tipoAttivita": null,
+        "verbale": "V-003",
+        "stato": "superato",
+        "isPartial": false
+      },
+      {
+        "numero": 4,
+        "codice": "8039248",
+        "nome": "Lingua Inglese B2",
+        "ssd": null,
+        "annoAccademico": "2021/2022",
+        "data": "2022-11-03",
+        "cfu": 3,
+        "voto": {
+          "tipo": "qualifica",
+          "valore": "IDONEO"
+        },
+        "votoLabel": "IDONEO",
+        "note": null,
+        "tipoAttivita": null,
+        "verbale": "V-004",
+        "stato": "idoneo",
+        "isPartial": false
+      },
+      {
+        "numero": 5,
+        "codice": "8039249",
+        "nome": "Algoritmi e Strutture Dati",
+        "ssd": "ING-INF/05",
+        "annoAccademico": "2022/2023",
+        "data": "2023-02-15",
+        "cfu": 9,
+        "voto": {
+          "tipo": "trentesimi",
+          "valore": 27,
+          "lode": false
+        },
+        "votoLabel": "27",
+        "note": null,
+        "tipoAttivita": null,
+        "verbale": "V-005",
+        "stato": "superato",
+        "isPartial": false
+      },
+      {
+        "numero": 6,
+        "codice": "8039250",
+        "nome": "Basi di Dati",
+        "ssd": "ING-INF/05",
+        "annoAccademico": "2022/2023",
+        "data": "2023-07-01",
+        "cfu": 6,
+        "voto": {
+          "tipo": "trentesimi",
+          "valore": 30,
+          "lode": false
+        },
+        "votoLabel": "30",
+        "note": null,
+        "tipoAttivita": null,
+        "verbale": "V-006",
+        "stato": "superato",
+        "isPartial": false
+      },
+      {
+        "numero": 7,
+        "codice": "8039299",
+        "nome": "Reti di Calcolatori",
+        "ssd": "ING-INF/03",
+        "annoAccademico": "2023/2024",
+        "data": null,
+        "cfu": 9,
+        "voto": null,
+        "votoLabel": null,
+        "note": null,
+        "tipoAttivita": null,
+        "verbale": null,
+        "stato": "in_corso",
+        "isPartial": false
+      }
+    ],
+    "rendimento": {
+      "esamiValidi": 5,
+      "cfuEsamiValidi": 45,
+      "idoneita": 1,
+      "cfuIdoneita": 3,
+      "mediaAritmetica": 28,
+      "mediaPonderata": 28
+    }
+  },
+  "anagrafica": {
+    "cognome": "Rossi",
+    "nome": "Mario",
+    "codiceFiscale": "RSSMRA02A01H501Z",
+    "dataNascita": "2002-01-01",
+    "comuneNascita": "Roma",
+    "provinciaNascita": "RM",
+    "nazioneCittadinanza": "ITALIA",
+    "cellulare": "+39 333 1234567",
+    "email": "mario.rossi@students.uniroma2.eu",
+    "skype": null,
+    "residenza": {
+      "indirizzo": "Via Roma 1",
+      "comune": "Roma",
+      "provincia": "RM",
+      "cap": "00100",
+      "telefono": null
+    },
+    "domicilio": {
+      "indirizzo": "Via del Politecnico 1",
+      "comune": "Roma",
+      "provincia": "RM",
+      "cap": "00133",
+      "telefono": null
+    },
+    "matricola": "0000000",
+    "facolta": "Ingegneria",
+    "corso": "Ingegneria Informatica",
+    "tipologiaCorso": "Laurea Triennale",
+    "sedeCorso": "Roma",
+    "codiceCorso": "H45",
+    "annoCorso": 3,
+    "annoCorsoLabel": "3 anno",
+    "aaImmatricolazione": "2021/2022",
+    "aaUltimaIscrizione": "2023/2024",
+    "statoCarriera": "Attiva",
+    "laurea": null,
+    "fotoUrl": null
+  },
+  "tasse": {
+    "studente": {
+      "matricola": "0000000",
+      "nome": "Mario",
+      "cognome": "Rossi"
+    },
+    "iscrizione": {
+      "anno": "2023/2024",
+      "tipo": "In corso",
+      "messaggio": "Iscrizione regolare per l'anno accademico 2023/2024."
+    },
+    "anni": [
+      {
+        "anno": "2023/2024",
+        "isee": "18.500",
+        "rate": [
+          {
+            "numero": "1",
+            "importo": 156,
+            "scadenza": "2023-10-31",
+            "saldato": true,
+            "bollettini": [
+              {
+                "numero": "B-2023-001",
+                "importo": 156,
+                "causale": "Prima rata",
+                "dataPagamento": "2023-10-20",
+                "iuv": "IT00123456789",
+                "dettaglio": [],
+                "convalidatoPagoPa": true,
+                "ricevuta": {
+                  "bollettinoId": "1001",
+                  "rataId": "1",
+                  "aa": "2023/2024"
+                }
+              }
+            ]
+          },
+          {
+            "numero": "2",
+            "importo": 300,
+            "scadenza": "2024-03-31",
+            "saldato": false,
+            "bollettini": []
+          }
+        ]
+      }
+    ],
+    "altriBollettini": [
+      {
+        "causale": "Imposta di bollo",
+        "importo": 16,
+        "dataPagamento": "2023-10-20",
+        "pagato": true,
+        "annoAccademico": "2023/2024",
+        "descrizione": null,
+        "iuv": "IT00987654321",
+        "ricevuta": {
+          "bollettinoId": "1002",
+          "rataId": null,
+          "aa": "2023/2024"
+        }
+      }
+    ]
+  },
+  "servizi": {
+    "servizi": [
+      {
+        "nome": "Office 365 Education",
+        "descrizione": "Suite Microsoft per studenti.",
+        "path": "/totem/jsp/Iscrizioni/sStudentiAttivaServizi.jsp?Entra=demoOffice",
+        "codes": [],
+        "azione": null,
+        "infoLink": null
+      },
+      {
+        "nome": "MATLAB",
+        "descrizione": "Licenza campus MathWorks.",
+        "path": "/totem/jsp/Iscrizioni/sStudentiAttivaServizi.jsp?Entra=demoMatlab",
+        "codes": [
+          {
+            "label": null,
+            "value": "DEMO-MATLAB-1234"
+          }
+        ],
+        "azione": null,
+        "infoLink": "https://www.mathworks.com"
+      },
+      {
+        "nome": "MyCampusXApp",
+        "descrizione": "Codice di attivazione su richiesta.",
+        "path": "/totem/jsp/Iscrizioni/sStudentiAttivaServizi.jsp?Entra=demoMyCampus",
+        "codes": [],
+        "azione": {
+          "label": "Genera codice",
+          "path": "/totem/jsp/Iscrizioni/richiestaAttivazione.jsp?Genera=si"
+        },
+        "infoLink": null
+      }
+    ]
+  },
+  "certificati": {
+    "studente": {
+      "cognome": "Rossi",
+      "nome": "Mario",
+      "matricola": "0000000",
+      "corso": "Ingegneria Informatica",
+      "tipologiaCorso": "Laurea Triennale",
+      "codiceCorso": "H45"
+    },
+    "certificati": [
+      {
+        "nome": "Certificato di iscrizione",
+        "path": "certificatoIscrizione.jsp",
+        "parametri": {
+          "tipo": "N"
+        }
+      },
+      {
+        "nome": "Certificato esami sostenuti",
+        "path": "certificatoEsami.jsp",
+        "parametri": {
+          "tipo": "N"
+        }
+      }
+    ],
+    "limiteNote": "Certificati fittizi (utente demo)."
+  },
+  "verbali": {
+    "header": {
+      "studente": "Mario Rossi",
+      "matricola": "0000000",
+      "cdl": "Ingegneria Informatica"
+    },
+    "verbali": [
+      {
+        "numero": 42,
+        "nome": "Reti di Calcolatori",
+        "docente": "Prof. Bianchi",
+        "annoAccademico": "2023/2024",
+        "data": "2024-06-10",
+        "cfu": 9,
+        "verbale": "V-2024-042"
+      }
+    ]
+  },
+  "pendenti": {
+    "header": {
+      "studente": "Mario Rossi",
+      "matricola": "0000000",
+      "cdl": "Ingegneria Informatica"
+    },
+    "esami": [
+      {
+        "numero": 1,
+        "codice": "8039299",
+        "nome": "Reti di Calcolatori",
+        "ssd": "ING-INF/03",
+        "annoAccademico": "2023/2024",
+        "data": "2024-06-10",
+        "cfu": 9,
+        "esito": "Superato",
+        "voto": "29",
+        "verbale": null
+      }
+    ]
+  },
+  "prenotazioni": {
+    "prenotazioni": [
+      {
+        "insegnamento": "Reti di Calcolatori",
+        "cfu": 9,
+        "codice": "8039299",
+        "docente": "BIANCHI",
+        "annoAccademico": "2023/2024",
+        "tipologia": "ESAME FINALE",
+        "finePrenotazione": "@isoInDays(16)",
+        "dataEsame": "@isoInDays(21)",
+        "appello": "II",
+        "posizione": 12,
+        "prenotati": 34,
+        "sede": null,
+        "turno": null,
+        "attiva": true,
+        "verbale": null,
+        "ref": {
+          "id": "9001",
+          "index": "0",
+          "ordine": "12"
+        }
+      },
+      {
+        "insegnamento": "Reti di Calcolatori",
+        "cfu": 9,
+        "codice": "8039299",
+        "docente": "BIANCHI",
+        "annoAccademico": "2023/2024",
+        "tipologia": "ESAME FINALE",
+        "finePrenotazione": "2024-06-05",
+        "dataEsame": "2024-06-10",
+        "appello": "I",
+        "posizione": 3,
+        "prenotati": 41,
+        "sede": null,
+        "turno": null,
+        "attiva": false,
+        "verbale": null,
+        "ref": {
+          "id": "9000",
+          "index": "1",
+          "ordine": "3"
+        }
+      }
+    ]
+  },
+  "prenotazioneDettaglio": {
+    "insegnamento": "Reti di Calcolatori",
+    "docente": "BIANCHI LUCA",
+    "annoAccademico": "2023/2024",
+    "dataEsame": "@isoInDays(21)",
+    "orario": "09:30",
+    "inizioPrenotazione": "@isoInDays(-10)",
+    "finePrenotazione": "@isoInDays(16)",
+    "modalita": "SCRITTO",
+    "tipologia": "ESAME FINALE",
+    "appello": "II",
+    "sessione": "ESTIVA",
+    "edificio": "Ingegneria Didattica",
+    "aula": "Aula 7",
+    "comunicazioni": null,
+    "numeroPrenotazione": "9001",
+    "moduli": [
+      {
+        "nome": "Reti di Calcolatori",
+        "docente": "BIANCHI LUCA",
+        "ssd": "ING-INF/03",
+        "cfu": 9
+      }
+    ]
+  },
+  "isee": {
+    "autorizzazioni": [
+      {
+        "annoAccademico": "2023/2024",
+        "autorizzazione": "Autorizzo l'Ateneo",
+        "dataAutorizzazione": "15/09/2023 10:00:00",
+        "stato": "Autorizzazione concessa, attestazione isee processata, tasse calcolate",
+        "ultimoAccessoInps": "16/09/2023 08:00:00",
+        "erroreInps": null,
+        "dataElaborazione": "17/09/2023 09:00:00",
+        "protocollo": "INPS-ISEE-2023-00000000X-00"
+      }
+    ]
+  },
+  "corsi": {
+    "corsi": [
+      {
+        "codice": "8039300",
+        "nome": "Ingegneria del Software",
+        "annoAccademico": "2023/2024",
+        "cfu": 9,
+        "docente": "VERDI ANNA",
+        "sessione": "PRIMO SEMESTRE",
+        "classeVirtuale": "Attivata",
+        "id": "1001"
+      },
+      {
+        "codice": "8039301",
+        "nome": "Sistemi Operativi",
+        "annoAccademico": "2023/2024",
+        "cfu": 9,
+        "docente": "NERI PAOLO",
+        "sessione": "UNICO",
+        "classeVirtuale": "Attivata",
+        "id": "1002"
+      }
+    ]
+  },
+  "calendario": [
+    {
+      "insegnamento": "RETI DI CALCOLATORI",
+      "idCorIns": "5001",
+      "cfu": 9,
+      "codice": "8039299",
+      "canale": "UNICO",
+      "docente": "BIANCHI LUCA",
+      "sessione": "INVERNALE",
+      "appello": "I",
+      "dataEsame": "@isoInDays(21)",
+      "ora": "09:30",
+      "aula": "Aula 7",
+      "inizioPrenotazione": "@isoInDays(-10)",
+      "finePrenotazione": "@isoInDays(16)",
+      "stato": "aperto"
+    },
+    {
+      "insegnamento": "RETI DI CALCOLATORI",
+      "idCorIns": "5001",
+      "cfu": 9,
+      "codice": "8039299",
+      "canale": "UNICO",
+      "docente": "BIANCHI LUCA",
+      "sessione": "INVERNALE",
+      "appello": "II",
+      "dataEsame": "@isoInDays(49)",
+      "ora": "09:30",
+      "aula": "Aula 7",
+      "inizioPrenotazione": "@isoInDays(25)",
+      "finePrenotazione": "@isoInDays(44)",
+      "stato": "chiuso"
+    },
+    {
+      "insegnamento": "INGEGNERIA DEL SOFTWARE",
+      "idCorIns": "5002",
+      "cfu": 9,
+      "codice": "8039300",
+      "canale": "UNICO",
+      "docente": "VERDI ANNA",
+      "sessione": "INVERNALE",
+      "appello": "I",
+      "dataEsame": "@isoInDays(23)",
+      "ora": "14:00",
+      "aula": "Aula 3",
+      "inizioPrenotazione": "@isoInDays(-5)",
+      "finePrenotazione": "@isoInDays(18)",
+      "stato": "aperto"
+    },
+    {
+      "insegnamento": "INGEGNERIA DEL SOFTWARE",
+      "idCorIns": "5002",
+      "cfu": 9,
+      "codice": "8039300",
+      "canale": "UNICO",
+      "docente": "VERDI ANNA",
+      "sessione": "INVERNALE",
+      "appello": "II",
+      "dataEsame": "@isoInDays(52)",
+      "ora": "14:00",
+      "aula": "Aula 3",
+      "inizioPrenotazione": "@isoInDays(30)",
+      "finePrenotazione": "@isoInDays(47)",
+      "stato": "chiuso"
+    }
+  ],
+  "infoInsegnamento": {
+    "obiettivi": "Conoscere i protocolli di rete e progettare semplici applicazioni distribuite.",
+    "prerequisiti": "Fondamenti di Informatica.",
+    "metodiInsegnamento": "FRONTALE",
+    "metodiValutazione": "SCRITTO E ORALE",
+    "programma": "Modello ISO/OSI e TCP/IP.\nLivello di trasporto: TCP e UDP.\nRouting e indirizzamento IP.",
+    "moduli": []
+  },
+  "piano": {
+    "cdl": "Ingegneria Informatica",
+    "annoCorso": "3",
+    "esami": [
+      {
+        "codice": "8039245",
+        "nome": "Analisi Matematica I",
+        "cfu": 9,
+        "annoCorso": "1",
+        "stato": "superato",
+        "ssd": "MAT/05",
+        "taf": "A",
+        "gruppo": "Insegnamenti obbligatori"
+      },
+      {
+        "codice": "8039246",
+        "nome": "Fondamenti di Informatica",
+        "cfu": 12,
+        "annoCorso": "1",
+        "stato": "superato",
+        "ssd": "ING-INF/05",
+        "taf": "B",
+        "gruppo": "Insegnamenti obbligatori"
+      },
+      {
+        "codice": "8039247",
+        "nome": "Fisica Generale",
+        "cfu": 9,
+        "annoCorso": "1",
+        "stato": "superato",
+        "ssd": "FIS/01",
+        "taf": "A",
+        "gruppo": "Insegnamenti obbligatori"
+      },
+      {
+        "codice": "8039248",
+        "nome": "Lingua Inglese B2",
+        "cfu": 3,
+        "annoCorso": "1",
+        "stato": "superato",
+        "ssd": null,
+        "taf": "F",
+        "gruppo": "Ulteriori attività formative"
+      },
+      {
+        "codice": "8039302",
+        "nome": "Geometria",
+        "cfu": 9,
+        "annoCorso": "1",
+        "stato": "da_fare",
+        "ssd": "MAT/03",
+        "taf": "A",
+        "gruppo": "Insegnamenti obbligatori"
+      },
+      {
+        "codice": "8039249",
+        "nome": "Algoritmi e Strutture Dati",
+        "cfu": 9,
+        "annoCorso": "2",
+        "stato": "superato",
+        "ssd": "ING-INF/05",
+        "taf": "B",
+        "gruppo": "Insegnamenti obbligatori"
+      },
+      {
+        "codice": "8039250",
+        "nome": "Basi di Dati",
+        "cfu": 6,
+        "annoCorso": "2",
+        "stato": "superato",
+        "ssd": "ING-INF/05",
+        "taf": "B",
+        "gruppo": "Insegnamenti obbligatori"
+      },
+      {
+        "codice": "8039303",
+        "nome": "Analisi Matematica II",
+        "cfu": 9,
+        "annoCorso": "2",
+        "stato": "da_fare",
+        "ssd": "MAT/05",
+        "taf": "A",
+        "gruppo": "Insegnamenti obbligatori"
+      },
+      {
+        "codice": "8039304",
+        "nome": "Elettronica",
+        "cfu": 9,
+        "annoCorso": "2",
+        "stato": "da_fare",
+        "ssd": "ING-INF/01",
+        "taf": "C",
+        "gruppo": "Insegnamenti obbligatori"
+      },
+      {
+        "codice": "8039305",
+        "nome": "Calcolo Numerico",
+        "cfu": 6,
+        "annoCorso": "2",
+        "stato": "da_fare",
+        "ssd": "MAT/08",
+        "taf": "C",
+        "gruppo": "Insegnamenti obbligatori"
+      },
+      {
+        "codice": "8039301",
+        "nome": "Sistemi Operativi",
+        "cfu": 9,
+        "annoCorso": "2",
+        "stato": "da_fare",
+        "ssd": "ING-INF/05",
+        "taf": "B",
+        "gruppo": "Insegnamenti obbligatori"
+      },
+      {
+        "codice": "8039306",
+        "nome": "Ricerca Operativa",
+        "cfu": 9,
+        "annoCorso": "2",
+        "stato": "da_fare",
+        "ssd": "MAT/09",
+        "taf": "C",
+        "gruppo": "Insegnamenti obbligatori"
+      },
+      {
+        "codice": "8039314",
+        "nome": "Economia e Organizzazione Aziendale",
+        "cfu": 9,
+        "annoCorso": "2",
+        "stato": "da_fare",
+        "ssd": "ING-IND/35",
+        "taf": "C",
+        "gruppo": "Insegnamenti obbligatori"
+      },
+      {
+        "codice": "8039299",
+        "nome": "Reti di Calcolatori",
+        "cfu": 9,
+        "annoCorso": "3",
+        "stato": "in_corso",
+        "ssd": "ING-INF/03",
+        "taf": "B",
+        "gruppo": "Insegnamenti obbligatori"
+      },
+      {
+        "codice": "8039300",
+        "nome": "Ingegneria del Software",
+        "cfu": 9,
+        "annoCorso": "3",
+        "stato": "da_fare",
+        "ssd": "ING-INF/05",
+        "taf": "B",
+        "gruppo": "Insegnamenti obbligatori"
+      },
+      {
+        "codice": "8039307",
+        "nome": "Programmazione Web",
+        "cfu": 9,
+        "annoCorso": "3",
+        "stato": "da_fare",
+        "ssd": "ING-INF/05",
+        "taf": "B",
+        "gruppo": "Insegnamenti obbligatori"
+      },
+      {
+        "codice": "8039308",
+        "nome": "Telecomunicazioni",
+        "cfu": 9,
+        "annoCorso": "3",
+        "stato": "da_fare",
+        "ssd": "ING-INF/03",
+        "taf": "C",
+        "gruppo": "Insegnamenti obbligatori"
+      },
+      {
+        "codice": "8039309",
+        "nome": "Automatica",
+        "cfu": 9,
+        "annoCorso": "3",
+        "stato": "da_fare",
+        "ssd": "ING-INF/04",
+        "taf": "C",
+        "gruppo": "Insegnamenti obbligatori"
+      },
+      {
+        "codice": "8039310",
+        "nome": "Machine Learning",
+        "cfu": 9,
+        "annoCorso": "3",
+        "stato": "da_fare",
+        "ssd": "ING-INF/05",
+        "taf": "D",
+        "gruppo": "QUADRO 1 Un esame da 9 CFU a scelta tra:"
+      },
+      {
+        "codice": "8039311",
+        "nome": "Sicurezza Informatica",
+        "cfu": 9,
+        "annoCorso": "3",
+        "stato": "da_fare",
+        "ssd": "ING-INF/05",
+        "taf": "D",
+        "gruppo": "Insegnamenti a scelta dello studente"
+      },
+      {
+        "codice": "8039312",
+        "nome": "Tirocinio",
+        "cfu": 6,
+        "annoCorso": "3",
+        "stato": "da_fare",
+        "ssd": null,
+        "taf": "S",
+        "gruppo": "Per stages e tirocini"
+      },
+      {
+        "codice": "8039313",
+        "nome": "Prova finale",
+        "cfu": 3,
+        "annoCorso": "3",
+        "stato": "da_fare",
+        "ssd": null,
+        "taf": "E",
+        "gruppo": "Per la prova finale"
+      }
+    ],
+    "piani": [
+      {
+        "ps": "00000000-0000-0000-0000-000000000000",
+        "aa": "2024/2025",
+        "ultimaModifica": "04/10/2024 09:47:21",
+        "denominazione": "Curriculum unico",
+        "status": "Approvato",
+        "composerUrl": "https://uniroma2studenti.gomp.it"
+      }
+    ],
+    "composerUrl": "https://delphi.uniroma2.it",
+    "esamiDa": {
+      "aa": "2024/2025",
+      "status": "Approvato"
+    }
+  },
+  "appelli": [
+    {
+      "codice": "8039299",
+      "insegnamento": "Reti di Calcolatori",
+      "data": "2024-07-15",
+      "postiDisponibili": 48,
+      "postiTotali": 60,
+      "iscritti": 12,
+      "stato": "aperto"
+    }
+  ]
+}
