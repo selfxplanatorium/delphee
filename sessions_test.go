@@ -82,3 +82,23 @@ func TestMirrorRouting(t *testing.T) {
 		t.Fatalf("redirect %q %v", got, err)
 	}
 }
+
+func TestCacheBoundsAndRefresh(t *testing.T) {
+	a := api{s: &session{}, now: time.Now()}
+	for i := range apiCacheMax + 1 {
+		a.storeEntry(str(i), i, time.Minute, a.now)
+	}
+	if len(a.s.cache) != apiCacheMax || a.s.cache["0"].value != nil {
+		t.Fatal("oldest cache entry was not evicted")
+	}
+	a.storeEntry("carriera", 1, 0, a.now)
+	a.storeEntry("calendario:2026", 2, time.Minute, a.now)
+	a.storeEntry("piano", 3, time.Hour, a.now)
+	a.refresh("/carriera/sessione", nil)
+	if a.s.cache["carriera"].value != 1 || a.s.cache["piano"].value != nil || a.s.cache["calendario:2026"].value != nil {
+		t.Fatal("planner refresh invalidated the wrong sources")
+	}
+	if apiEntryExpired(a.s.cache["carriera"], a.now.Add(48*time.Hour)) {
+		t.Fatal("transcript expired without explicit refresh")
+	}
+}

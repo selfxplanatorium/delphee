@@ -47,11 +47,12 @@ func isDemoLogin(matricola, password string) bool {
 // session is one logged-in user, keyed by an opaque bearer token. Each token
 // owns its own upstream client, GOMP session and in-memory cache.
 type session struct {
-	base   string
-	demo   bool
-	client *portal.Client
-	gomp   *portal.Gomp
-	cache  map[string]cacheEntry
+	base     string
+	demo     bool
+	client   *portal.Client
+	gomp     *portal.Gomp
+	cache    map[string]cacheEntry
+	cacheSeq uint64
 
 	// Authentication state exposed by /session/* and used for cache keys.
 
